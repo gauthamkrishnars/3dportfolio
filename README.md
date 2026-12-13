@@ -17,6 +17,14 @@
 
 This project is an interactive, scroll-driven 3D developer portfolio. As the user navigates the site, the 3D scene responds kinetically to scroll depth, dynamic camera choreography, cursor gaze tracking, and section milestones.
 
+### 🏆 Hackathon Recognition
+
+Awarded **1st Place** in the **AWS SCTCE Portfolio Hackathon** (AWS Builder Center):
+
+<p align="center">
+  <img src="./images/hackathon-winner.jpg" alt="AWS Portfolio Hackathon - 1st Place Winner: Gautham Krishna R S" width="420" />
+</p>
+
 ### ✨ Key Features
 
 1. **Signature Cinematic Preloader**
