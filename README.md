@@ -1,12 +1,13 @@
 # 🚀 Gautham Krishna R S | Interactive 3D Portfolio
 
+[![1st Place](https://img.shields.io/badge/🏆%201st%20Place-AWS%20SCTCE%20Portfolio%20Hackathon-FFD700?style=flat)](https://aws.amazon.com)
 [![AWS Architecture](https://img.shields.io/badge/AWS-Amplify%20%7C%20CloudFront%20%7C%20S3-FF9900?logo=amazon-aws&logoColor=white)](https://aws.amazon.com)
 [![Three.js](https://img.shields.io/badge/Three.js-WebGL%203D-black?logo=three.js)](https://threejs.org)
 [![React Three Fiber](https://img.shields.io/badge/R3F-React%20Three%20Fiber-478CBF?logo=react)](https://docs.pmnd.rs/react-three-fiber)
 [![Vite](https://img.shields.io/badge/Bundled%20with-Vite-646CFF?logo=vite)](https://vitejs.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
-> **Built for the AWS SCTCE Portfolio Hackathon**  
+> **🏆 1st Place Winner — AWS SCTCE Portfolio Hackathon**  
 > Live Production URL: [https://main.dumibcrgodudl.amplifyapp.com/](https://main.dumibcrgodudl.amplifyapp.com/)  
 > An immersive, high-performance 3D portfolio that bridges WebGL visual computing with production-grade AWS cloud architecture.
 
